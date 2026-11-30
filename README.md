@@ -35,3 +35,7 @@ Python 3.8 or later, Jupyter, and: `pandas`, `numpy`, `matplotlib`, `seaborn`, `
 ## What changed
 
 `tokenizer.batch_encode_plus(..., pad_to_max_length=True)` and `from transformers import AdamW` no longer exist in current transformers, and the device was fixed to CUDA. `CW2_Group11_NLP.ipynb` now calls the tokenizer directly with `padding='max_length'`, uses `torch.optim.AdamW`, and falls back to the CPU when there is no GPU.
+
+## License
+
+MIT. See `LICENSE`.
