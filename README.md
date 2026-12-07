@@ -2,8 +2,6 @@
 
 Classifies news articles as real or fake. The project compares classic text processing with a BERT model from Hugging Face Transformers. It was a group coursework project for an NLP course (Group 11).
 
-**Live demo:** LIVE_DEMO_URL
-
 ## Files
 
 | File | What it is |
@@ -17,9 +15,9 @@ Classifies news articles as real or fake. The project compares classic text proc
 | `CW2_Group11_NLP.pdf`, `CW2_Group11_NLP.pptx` | Report and presentation |
 | `Fake.csv`, `True.csv` | Sample copies of the data (see the note below) |
 
-## The live demo
+## The demo
 
-The app is a lighter model than the one in the notebooks: TF-IDF over word unigrams
+Run it with `streamlit run app.py` (see below). It is a lighter model than the one in the notebooks: TF-IDF over word unigrams
 and bigrams, then logistic regression, trained on 34,103 articles from the full ISOT
 dataset. It scores 98.9% accuracy on a held-out 5,116-article test split, using the
 same 70/15/15 split and seed as the notebook. Training takes about 20 seconds on a CPU.
