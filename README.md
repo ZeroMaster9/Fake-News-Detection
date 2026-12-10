@@ -2,7 +2,7 @@
 
 Classifies news articles as real or fake. The project compares classic text processing with a BERT model from Hugging Face Transformers. It was a group coursework project for an NLP course (Group 11).
 
-**Live demo:** [fake-news-detection.streamlit.app](https://fake-news-detection-najplrxhmvfmttbvcpunzo.streamlit.app/). Paste an article and get a real or fake score.
+**Live demo:** [Check the link here 🔗](https://fake-news-detection-najplrxhmvfmttbvcpunzo.streamlit.app/). Paste an article and get a real or fake score.
 
 ## Files
 
